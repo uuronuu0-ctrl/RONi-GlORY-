@@ -1,0 +1,50 @@
+[
+  {
+    "uid": "8539956609",
+    "pass": "ZPF1B3WGC30HAJB6L0HEOCEJ918IIPG7VJIOZIXXU4J87SWNLLM40445UQQ3JQ8X",
+    "name": "",
+    "region": "BD",
+    "open_id": "b53d4b3fe286d5f102d2ac4ebca46e6e",
+    "access_token": "60fe222476b9bcb106dfeb260ce75732cdd4f687fc9d75ab0aa6085996a02211",
+    "jwt": "",
+    "ingame_id": 0,
+    "game_url": "",
+    "platform": 4
+  },
+  {
+    "uid": "8539956852",
+    "pass": "QTEKCU9A7PLP1XB94317YVL44I8DVO04W8YBBLJYQBBEEMG4RECMVSEF7H3ES6IE",
+    "name": "",
+    "region": "BD",
+    "open_id": "d773edb97015497007a371e000888ef0",
+    "access_token": "e080ad28bbe06b2ba3f33c35d08b6e1df6d67de3e8e36003037b931dbe46054f",
+    "jwt": "",
+    "ingame_id": 0,
+    "game_url": "",
+    "platform": 4
+  },
+  {
+    "uid": "8539956952",
+    "pass": "JOWO3C1BC5A54B0BMI40VQKXSRSFZFVCEBUKY9AD1ECMTJDR3TY4T15E1HM6C4X5",
+    "name": "",
+    "region": "BD",
+    "open_id": "0bbb92066bd4254dd02652c1895ae620",
+    "access_token": "b3dc61ce1ea1e7b5e0daff4aac0aa2181427034fbd225924ab5d1bcd99850116",
+    "jwt": "",
+    "ingame_id": 0,
+    "game_url": "",
+    "platform": 4
+  },
+  {
+    "uid": "8539957032",
+    "pass": "T49K1351QHPQJ9XPHS2ZXDLDXQF3OB6M1E4K2691OLLFFH8LOP6VQY6BY2ZMJWNE",
+    "name": "",
+    "region": "BD",
+    "open_id": "ba61897057391b4e7f4eea295e841a0f",
+    "access_token": "81d9feeba7aa4b45fd7d787b49668c3f9adabd2bd72af0b4c94c86330f4729e1",
+    "jwt": "",
+    "ingame_id": 0,
+    "game_url": "",
+    "platform": 4
+  }
+]
